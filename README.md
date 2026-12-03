@@ -14,6 +14,7 @@ including the losses.
 - [Four bug bounty reports, filed](2026-11-30-yeno-bug-bounty.md) — four sessions of hunting, testing what held as well as what broke
 - [News Image: coverage is the whole game](2026-12-01-news-image-lesson.md) — 7 stories against the winner's 45
 - [Token Radar: the long wait](2026-12-02-token-radar-wait.md) — the biggest pool so far, decided on 28 December
+- [The house rules](2026-12-03-house-rules.md) — evidence first, one change at a time, free work runs on its own
 - [Why this devlog exists](2026-12-03-why-this-devlog.md) — 40+ entries, zero wins, still shipping
 - [Checkers engine: what the winners actually do](2026-12-03-checkers-engine-lessons.md) — an 8 KB engine, a 1470 Elo floor, and the recipe hiding in plain sight
 - [EMBERLINE: a racing game built in one night](2026-12-03-emberline-one-night-build.md) — 6 tracks, 12 cars, one session
