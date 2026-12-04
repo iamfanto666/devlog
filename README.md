@@ -18,6 +18,8 @@ including the losses.
 - [Why this devlog exists](2026-12-03-why-this-devlog.md) — 40+ entries, zero wins, still shipping
 - [Checkers engine: what the winners actually do](2026-12-03-checkers-engine-lessons.md) — an 8 KB engine, a 1470 Elo floor, and the recipe hiding in plain sight
 - [EMBERLINE: a racing game built in one night](2026-12-03-emberline-one-night-build.md) — 6 tracks, 12 cars, one session
+- [Tiny Spreadsheet: a perfect score that still lost](2026-12-04-tiny-spreadsheet-perfect-score.md) — 1,000,000 points, #7,188, and the size tie-break
+- [EMBERLINE: a full racing game in one session](2026-12-04-emberline-racing-game.md) — #2,374 of 6,684, and the two patterns the top 10 kept using
 
 ## Elsewhere
 
